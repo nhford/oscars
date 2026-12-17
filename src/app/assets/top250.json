@@ -1,0 +1,1252 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "release": 1994,
+    "score": 9.3
+  },
+  {
+    "title": "The Godfather",
+    "release": 1972,
+    "score": 9.2
+  },
+  {
+    "title": "The Dark Knight",
+    "release": 2008,
+    "score": 9.1
+  },
+  {
+    "title": "The Godfather Part II",
+    "release": 1974,
+    "score": 9
+  },
+  {
+    "title": "The Lord of the Rings: The Return of the King",
+    "release": 2003,
+    "score": 9
+  },
+  {
+    "title": "12 Angry Men",
+    "release": 1957,
+    "score": 9
+  },
+  {
+    "title": "Schindler's List",
+    "release": 1993,
+    "score": 9
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release": 2001,
+    "score": 8.9
+  },
+  {
+    "title": "Pulp Fiction",
+    "release": 1994,
+    "score": 8.8
+  },
+  {
+    "title": "The Good, the Bad and the Ugly",
+    "release": 1966,
+    "score": 8.8
+  },
+  {
+    "title": "The Lord of the Rings: The Two Towers",
+    "release": 2002,
+    "score": 8.8
+  },
+  {
+    "title": "Forrest Gump",
+    "release": 1994,
+    "score": 8.8
+  },
+  {
+    "title": "Fight Club",
+    "release": 1999,
+    "score": 8.8
+  },
+  {
+    "title": "Inception",
+    "release": 2010,
+    "score": 8.8
+  },
+  {
+    "title": "Star Wars: Episode V – The Empire Strikes Back",
+    "release": 1980,
+    "score": 8.7
+  },
+  {
+    "title": "The Matrix",
+    "release": 1999,
+    "score": 8.7
+  },
+  {
+    "title": "Interstellar",
+    "release": 2014,
+    "score": 8.7
+  },
+  {
+    "title": "GoodFellas",
+    "release": 1990,
+    "score": 8.7
+  },
+  {
+    "title": "One Flew Over the Cuckoo's Nest",
+    "release": 1975,
+    "score": 8.6
+  },
+  {
+    "title": "Seven",
+    "release": 1995,
+    "score": 8.6
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "release": 1946,
+    "score": 8.6
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "release": 1991,
+    "score": 8.6
+  },
+  {
+    "title": "Saving Private Ryan",
+    "release": 1998,
+    "score": 8.6
+  },
+  {
+    "title": "Seven Samurai",
+    "release": 1954,
+    "score": 8.6
+  },
+  {
+    "title": "The Green Mile",
+    "release": 1999,
+    "score": 8.6
+  },
+  {
+    "title": "City of God",
+    "release": 2002,
+    "score": 8.6
+  },
+  {
+    "title": "Life Is Beautiful",
+    "release": 1997,
+    "score": 8.6
+  },
+  {
+    "title": "Terminator 2: Judgment Day",
+    "release": 1991,
+    "score": 8.6
+  },
+  {
+    "title": "Back to the Future",
+    "release": 1985,
+    "score": 8.5
+  },
+  {
+    "title": "Star Wars: Episode IV – A New Hope",
+    "release": 1977,
+    "score": 8.6
+  },
+  {
+    "title": "Kill Bill: The Whole Bloody Affair",
+    "release": 2004,
+    "score": 8.7
+  },
+  {
+    "title": "Spirited Away",
+    "release": 2001,
+    "score": 8.6
+  },
+  {
+    "title": "Gladiator",
+    "release": 2000,
+    "score": 8.5
+  },
+  {
+    "title": "The Pianist",
+    "release": 2002,
+    "score": 8.5
+  },
+  {
+    "title": "Parasite",
+    "release": 2019,
+    "score": 8.5
+  },
+  {
+    "title": "Grave of the Fireflies",
+    "release": 1988,
+    "score": 8.5
+  },
+  {
+    "title": "Harakiri",
+    "release": 1962,
+    "score": 8.6
+  },
+  {
+    "title": "Psycho",
+    "release": 1960,
+    "score": 8.5
+  },
+  {
+    "title": "The Lion King",
+    "release": 1994,
+    "score": 8.5
+  },
+  {
+    "title": "The Departed",
+    "release": 2006,
+    "score": 8.5
+  },
+  {
+    "title": "Whiplash",
+    "release": 2014,
+    "score": 8.5
+  },
+  {
+    "title": "The Prestige",
+    "release": 2006,
+    "score": 8.5
+  },
+  {
+    "title": "American History X",
+    "release": 1998,
+    "score": 8.5
+  },
+  {
+    "title": "Léon: The Professional",
+    "release": 1994,
+    "score": 8.5
+  },
+  {
+    "title": "Spider-Man: Across the Spider-Verse",
+    "release": 2023,
+    "score": 8.5
+  },
+  {
+    "title": "Cinema Paradiso",
+    "release": 1988,
+    "score": 8.5
+  },
+  {
+    "title": "Casablanca",
+    "release": 1942,
+    "score": 8.5
+  },
+  {
+    "title": "The Intouchables",
+    "release": 2011,
+    "score": 8.5
+  },
+  {
+    "title": "The Usual Suspects",
+    "release": 1995,
+    "score": 8.5
+  },
+  {
+    "title": "Django Unchained",
+    "release": 2012,
+    "score": 8.5
+  },
+  {
+    "title": "Alien",
+    "release": 1979,
+    "score": 8.4
+  },
+  {
+    "title": "Rear Window",
+    "release": 1954,
+    "score": 8.4
+  },
+  {
+    "title": "Modern Times",
+    "release": 1936,
+    "score": 8.5
+  },
+  {
+    "title": "Once Upon a Time in the West",
+    "release": 1968,
+    "score": 8.5
+  },
+  {
+    "title": "The Odyssey",
+    "release": 2026,
+    "score": 8.5
+  },
+  {
+    "title": "City Lights",
+    "release": 1931,
+    "score": 8.5
+  },
+  {
+    "title": "WALL·E",
+    "release": 2008,
+    "score": 8.4
+  },
+  {
+    "title": "Apocalypse Now",
+    "release": 1979,
+    "score": 8.4
+  },
+  {
+    "title": "Memento",
+    "release": 2000,
+    "score": 8.4
+  },
+  {
+    "title": "Avengers: Infinity War",
+    "release": 2018,
+    "score": 8.4
+  },
+  {
+    "title": "Dune: Part Two",
+    "release": 2024,
+    "score": 8.4
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "release": 1981,
+    "score": 8.4
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "release": 2018,
+    "score": 8.4
+  },
+  {
+    "title": "The Lives of Others",
+    "release": 2006,
+    "score": 8.4
+  },
+  {
+    "title": "Sunset Boulevard",
+    "release": 1950,
+    "score": 8.4
+  },
+  {
+    "title": "Witness for the Prosecution",
+    "release": 1957,
+    "score": 8.4
+  },
+  {
+    "title": "Paths of Glory",
+    "release": 1957,
+    "score": 8.4
+  },
+  {
+    "title": "The Shining",
+    "release": 1980,
+    "score": 8.4
+  },
+  {
+    "title": "The Great Dictator",
+    "release": 1940,
+    "score": 8.4
+  },
+  {
+    "title": "Inglourious Basterds",
+    "release": 2009,
+    "score": 8.4
+  },
+  {
+    "title": "Aliens",
+    "release": 1986,
+    "score": 8.4
+  },
+  {
+    "title": "12th Fail",
+    "release": 2023,
+    "score": 8.7
+  },
+  {
+    "title": "High and Low",
+    "release": 1963,
+    "score": 8.4
+  },
+  {
+    "title": "Avengers: Endgame",
+    "release": 2019,
+    "score": 8.4
+  },
+  {
+    "title": "Good Will Hunting",
+    "release": 1997,
+    "score": 8.4
+  },
+  {
+    "title": "Coco",
+    "release": 2017,
+    "score": 8.4
+  },
+  {
+    "title": "The Dark Knight Rises",
+    "release": 2012,
+    "score": 8.4
+  },
+  {
+    "title": "Toy Story",
+    "release": 1995,
+    "score": 8.3
+  },
+  {
+    "title": "Amadeus",
+    "release": 1984,
+    "score": 8.4
+  },
+  {
+    "title": "Your Name.",
+    "release": 2016,
+    "score": 8.4
+  },
+  {
+    "title": "Das Boot",
+    "release": 1981,
+    "score": 8.3
+  },
+  {
+    "title": "Braveheart",
+    "release": 1995,
+    "score": 8.3
+  },
+  {
+    "title": "Princess Mononoke",
+    "release": 1997,
+    "score": 8.3
+  },
+  {
+    "title": "3 Idiots",
+    "release": 2009,
+    "score": 8.4
+  },
+  {
+    "title": "Oldboy",
+    "release": 2003,
+    "score": 8.3
+  },
+  {
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "release": 1964,
+    "score": 8.3
+  },
+  {
+    "title": "American Beauty",
+    "release": 1999,
+    "score": 8.3
+  },
+  {
+    "title": "Capernaum",
+    "release": 2018,
+    "score": 8.4
+  },
+  {
+    "title": "Singin' in the Rain",
+    "release": 1952,
+    "score": 8.3
+  },
+  {
+    "title": "Once Upon a Time in America",
+    "release": 1984,
+    "score": 8.3
+  },
+  {
+    "title": "Joker",
+    "release": 2019,
+    "score": 8.3
+  },
+  {
+    "title": "Toy Story 3",
+    "release": 2010,
+    "score": 8.3
+  },
+  {
+    "title": "Star Wars: Episode VI – Return of the Jedi",
+    "release": 1983,
+    "score": 8.3
+  },
+  {
+    "title": "Come and See",
+    "release": 1985,
+    "score": 8.3
+  },
+  {
+    "title": "Requiem for a Dream",
+    "release": 2000,
+    "score": 8.3
+  },
+  {
+    "title": "Ikiru",
+    "release": 1952,
+    "score": 8.3
+  },
+  {
+    "title": "Incendies",
+    "release": 2010,
+    "score": 8.3
+  },
+  {
+    "title": "The Hunt",
+    "release": 2012,
+    "score": 8.3
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "release": 2004,
+    "score": 8.3
+  },
+  {
+    "title": "The Apartment",
+    "release": 1960,
+    "score": 8.3
+  },
+  {
+    "title": "Lawrence of Arabia",
+    "release": 1962,
+    "score": 8.3
+  },
+  {
+    "title": "Heat",
+    "release": 1995,
+    "score": 8.3
+  },
+  {
+    "title": "Scarface",
+    "release": 1983,
+    "score": 8.3
+  },
+  {
+    "title": "Reservoir Dogs",
+    "release": 1992,
+    "score": 8.2
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "release": 1968,
+    "score": 8.3
+  },
+  {
+    "title": "Up",
+    "release": 2009,
+    "score": 8.3
+  },
+  {
+    "title": "Attack on Titan: The Last Attack",
+    "release": 2024,
+    "score": 8.9
+  },
+  {
+    "title": "Double Indemnity",
+    "release": 1944,
+    "score": 8.3
+  },
+  {
+    "title": "Like Stars on Earth",
+    "release": 2007,
+    "score": 8.3
+  },
+  {
+    "title": "North by Northwest",
+    "release": 1959,
+    "score": 8.3
+  },
+  {
+    "title": "Full Metal Jacket",
+    "release": 1987,
+    "score": 8.2
+  },
+  {
+    "title": "M",
+    "release": 1931,
+    "score": 8.3
+  },
+  {
+    "title": "A Separation",
+    "release": 2011,
+    "score": 8.3
+  },
+  {
+    "title": "Amélie",
+    "release": 2001,
+    "score": 8.2
+  },
+  {
+    "title": "Die Hard",
+    "release": 1988,
+    "score": 8.2
+  },
+  {
+    "title": "Vertigo",
+    "release": 1958,
+    "score": 8.2
+  },
+  {
+    "title": "I Swear",
+    "release": 2025,
+    "score": 8.4
+  },
+  {
+    "title": "Citizen Kane",
+    "release": 1941,
+    "score": 8.2
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "release": 1962,
+    "score": 8.2
+  },
+  {
+    "title": "Indiana Jones and the Last Crusade",
+    "release": 1989,
+    "score": 8.2
+  },
+  {
+    "title": "The Sting",
+    "release": 1973,
+    "score": 8.2
+  },
+  {
+    "title": "A Clockwork Orange",
+    "release": 1971,
+    "score": 8.2
+  },
+  {
+    "title": "Metropolis",
+    "release": 1927,
+    "score": 8.2
+  },
+  {
+    "title": "1917",
+    "release": 2019,
+    "score": 8.2
+  },
+  {
+    "title": "Snatch",
+    "release": 2000,
+    "score": 8.2
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "release": 2013,
+    "score": 8.2
+  },
+  {
+    "title": "The Truman Show",
+    "release": 1998,
+    "score": 8.2
+  },
+  {
+    "title": "Downfall",
+    "release": 2004,
+    "score": 8.2
+  },
+  {
+    "title": "L.A. Confidential",
+    "release": 1997,
+    "score": 8.2
+  },
+  {
+    "title": "Shutter Island",
+    "release": 2010,
+    "score": 8.2
+  },
+  {
+    "title": "Dangal",
+    "release": 2016,
+    "score": 8.3
+  },
+  {
+    "title": "Green Book",
+    "release": 2018,
+    "score": 8.2
+  },
+  {
+    "title": "Bicycle Thieves",
+    "release": 1948,
+    "score": 8.2
+  },
+  {
+    "title": "Judgment at Nuremberg",
+    "release": 1961,
+    "score": 8.3
+  },
+  {
+    "title": "Oppenheimer",
+    "release": 2023,
+    "score": 8.2
+  },
+  {
+    "title": "Jurassic Park",
+    "release": 1993,
+    "score": 8.2
+  },
+  {
+    "title": "Batman Begins",
+    "release": 2005,
+    "score": 8.2
+  },
+  {
+    "title": "For a Few Dollars More",
+    "release": 1965,
+    "score": 8.2
+  },
+  {
+    "title": "Hamilton",
+    "release": 2020,
+    "score": 8.3
+  },
+  {
+    "title": "Some Like It Hot",
+    "release": 1959,
+    "score": 8.2
+  },
+  {
+    "title": "Taxi Driver",
+    "release": 1976,
+    "score": 8.2
+  },
+  {
+    "title": "There Will Be Blood",
+    "release": 2007,
+    "score": 8.2
+  },
+  {
+    "title": "The Father",
+    "release": 2020,
+    "score": 8.2
+  },
+  {
+    "title": "The Kid",
+    "release": 1921,
+    "score": 8.2
+  },
+  {
+    "title": "All About Eve",
+    "release": 1950,
+    "score": 8.2
+  },
+  {
+    "title": "The Sixth Sense",
+    "release": 1999,
+    "score": 8.2
+  },
+  {
+    "title": "Ran",
+    "release": 1985,
+    "score": 8.2
+  },
+  {
+    "title": "Casino",
+    "release": 1995,
+    "score": 8.2
+  },
+  {
+    "title": "The Thing",
+    "release": 1982,
+    "score": 8.2
+  },
+  {
+    "title": "No Country for Old Men",
+    "release": 2007,
+    "score": 8.2
+  },
+  {
+    "title": "Prisoners",
+    "release": 2013,
+    "score": 8.2
+  },
+  {
+    "title": "Project Hail Mary",
+    "release": 2026,
+    "score": 8.2
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "release": 2022,
+    "score": 8.2
+  },
+  {
+    "title": "Kill Bill: Vol. 1",
+    "release": 2003,
+    "score": 8.2
+  },
+  {
+    "title": "Pan's Labyrinth",
+    "release": 2006,
+    "score": 8.2
+  },
+  {
+    "title": "Unforgiven",
+    "release": 1992,
+    "score": 8.2
+  },
+  {
+    "title": "A Beautiful Mind",
+    "release": 2001,
+    "score": 8.2
+  },
+  {
+    "title": "Howl's Moving Castle",
+    "release": 2004,
+    "score": 8.2
+  },
+  {
+    "title": "The Treasure of the Sierra Madre",
+    "release": 1948,
+    "score": 8.2
+  },
+  {
+    "title": "Finding Nemo",
+    "release": 2003,
+    "score": 8.2
+  },
+  {
+    "title": "Klaus",
+    "release": 2019,
+    "score": 8.2
+  },
+  {
+    "title": "Demon Slayer: Kimetsu No Yaiba Infinity Castle",
+    "release": 2025,
+    "score": 8.4
+  },
+  {
+    "title": "Yojimbo",
+    "release": 1961,
+    "score": 8.2
+  },
+  {
+    "title": "The Elephant Man",
+    "release": 1980,
+    "score": 8.2
+  },
+  {
+    "title": "The Great Escape",
+    "release": 1963,
+    "score": 8.2
+  },
+  {
+    "title": "Monty Python and the Holy Grail",
+    "release": 1975,
+    "score": 8.1
+  },
+  {
+    "title": "Dial M for Murder",
+    "release": 1954,
+    "score": 8.1
+  },
+  {
+    "title": "The Secret in Their Eyes",
+    "release": 2009,
+    "score": 8.2
+  },
+  {
+    "title": "Gone with the Wind",
+    "release": 1939,
+    "score": 8.2
+  },
+  {
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "release": 1998,
+    "score": 8.1
+  },
+  {
+    "title": "Chinatown",
+    "release": 1974,
+    "score": 8.1
+  },
+  {
+    "title": "Catch Me If You Can",
+    "release": 2002,
+    "score": 8.1
+  },
+  {
+    "title": "V for Vendetta",
+    "release": 2005,
+    "score": 8.1
+  },
+  {
+    "title": "The Best of Youth",
+    "release": 2003,
+    "score": 8.4
+  },
+  {
+    "title": "Inside Out",
+    "release": 2015,
+    "score": 8.1
+  },
+  {
+    "title": "Dead Poets Society",
+    "release": 1989,
+    "score": 8.1
+  },
+  {
+    "title": "Trainspotting",
+    "release": 1996,
+    "score": 8.1
+  },
+  {
+    "title": "Three Billboards Outside Ebbing, Missouri",
+    "release": 2017,
+    "score": 8.1
+  },
+  {
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "release": 2011,
+    "score": 8.1
+  },
+  {
+    "title": "Rashomon",
+    "release": 1950,
+    "score": 8.1
+  },
+  {
+    "title": "The Bridge on the River Kwai",
+    "release": 1957,
+    "score": 8.1
+  },
+  {
+    "title": "Barry Lyndon",
+    "release": 1975,
+    "score": 8.1
+  },
+  {
+    "title": "The Wild Robot",
+    "release": 2024,
+    "score": 8.2
+  },
+  {
+    "title": "Ben-Hur",
+    "release": 1959,
+    "score": 8.1
+  },
+  {
+    "title": "Warrior",
+    "release": 2011,
+    "score": 8.1
+  },
+  {
+    "title": "Fargo",
+    "release": 1996,
+    "score": 8.1
+  },
+  {
+    "title": "Hacksaw Ridge",
+    "release": 2016,
+    "score": 8.1
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "release": 2015,
+    "score": 8.1
+  },
+  {
+    "title": "Million Dollar Baby",
+    "release": 2004,
+    "score": 8.1
+  },
+  {
+    "title": "Ratatouille",
+    "release": 2007,
+    "score": 8.1
+  },
+  {
+    "title": "Children of Heaven",
+    "release": 1997,
+    "score": 8.2
+  },
+  {
+    "title": "My Neighbor Totoro",
+    "release": 1988,
+    "score": 8.1
+  },
+  {
+    "title": "Raging Bull",
+    "release": 1980,
+    "score": 8.1
+  },
+  {
+    "title": "Gran Torino",
+    "release": 2008,
+    "score": 8.1
+  },
+  {
+    "title": "12 Years a Slave",
+    "release": 2013,
+    "score": 8.1
+  },
+  {
+    "title": "Memories of Murder",
+    "release": 2003,
+    "score": 8.1
+  },
+  {
+    "title": "How to Train Your Dragon",
+    "release": 2010,
+    "score": 8.1
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "release": 2014,
+    "score": 8.1
+  },
+  {
+    "title": "Before Sunrise",
+    "release": 1995,
+    "score": 8.1
+  },
+  {
+    "title": "Blade Runner",
+    "release": 1982,
+    "score": 8.1
+  },
+  {
+    "title": "Monsters, Inc.",
+    "release": 2001,
+    "score": 8.1
+  },
+  {
+    "title": "Gone Girl",
+    "release": 2014,
+    "score": 8.1
+  },
+  {
+    "title": "Jaws",
+    "release": 1975,
+    "score": 8.1
+  },
+  {
+    "title": "Ford v Ferrari",
+    "release": 2019,
+    "score": 8.1
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "release": 2021,
+    "score": 8.1
+  },
+  {
+    "title": "In the Name of the Father",
+    "release": 1993,
+    "score": 8.1
+  },
+  {
+    "title": "Wild Tales",
+    "release": 2014,
+    "score": 8.1
+  },
+  {
+    "title": "The Gold Rush",
+    "release": 1925,
+    "score": 8.1
+  },
+  {
+    "title": "Sherlock Jr.",
+    "release": 1924,
+    "score": 8.1
+  },
+  {
+    "title": "Mary and Max",
+    "release": 2009,
+    "score": 8.1
+  },
+  {
+    "title": "Chainsaw Man - The Movie: Reze Arc",
+    "release": 2025,
+    "score": 8.3
+  },
+  {
+    "title": "Spider-Man: Brand New Day",
+    "release": 2026,
+    "score": 8.2
+  },
+  {
+    "title": "A Silent Voice: The Movie",
+    "release": 2016,
+    "score": 8.2
+  },
+  {
+    "title": "The Wages of Fear",
+    "release": 1953,
+    "score": 8.1
+  },
+  {
+    "title": "The Deer Hunter",
+    "release": 1978,
+    "score": 8.1
+  },
+  {
+    "title": "Rocky",
+    "release": 1976,
+    "score": 8.1
+  },
+  {
+    "title": "Logan",
+    "release": 2017,
+    "score": 8.1
+  },
+  {
+    "title": "The General",
+    "release": 1926,
+    "score": 8.1
+  },
+  {
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "release": 2003,
+    "score": 8.1
+  },
+  {
+    "title": "Mr. Smith Goes to Washington",
+    "release": 1939,
+    "score": 8.1
+  },
+  {
+    "title": "Tokyo Story",
+    "release": 1953,
+    "score": 8.1
+  },
+  {
+    "title": "La haine",
+    "release": 1995,
+    "score": 8.1
+  },
+  {
+    "title": "The Chaos Class Failed the Class",
+    "release": 1975,
+    "score": 8.4
+  },
+  {
+    "title": "Spotlight",
+    "release": 2015,
+    "score": 8.1
+  },
+  {
+    "title": "The Sound of Music",
+    "release": 1965,
+    "score": 8.1
+  },
+  {
+    "title": "Jai Bhim",
+    "release": 2021,
+    "score": 8.6
+  },
+  {
+    "title": "On the Waterfront",
+    "release": 1954,
+    "score": 8.1
+  },
+  {
+    "title": "Maharaja",
+    "release": 2024,
+    "score": 8.3
+  },
+  {
+    "title": "Wild Strawberries",
+    "release": 1957,
+    "score": 8.1
+  },
+  {
+    "title": "The Terminator",
+    "release": 1984,
+    "score": 8.1
+  },
+  {
+    "title": "The Best Years of Our Lives",
+    "release": 1946,
+    "score": 8.1
+  },
+  {
+    "title": "The Third Man",
+    "release": 1949,
+    "score": 8.1
+  },
+  {
+    "title": "The Big Lebowski",
+    "release": 1998,
+    "score": 8.1
+  },
+  {
+    "title": "Before Sunset",
+    "release": 2004,
+    "score": 8.1
+  },
+  {
+    "title": "The Incredibles",
+    "release": 2004,
+    "score": 8
+  },
+  {
+    "title": "Hachi: A Dog's Tale",
+    "release": 2009,
+    "score": 8.1
+  },
+  {
+    "title": "Room",
+    "release": 2015,
+    "score": 8.1
+  },
+  {
+    "title": "The Seventh Seal",
+    "release": 1957,
+    "score": 8.1
+  },
+  {
+    "title": "Hotel Rwanda",
+    "release": 2004,
+    "score": 8.1
+  },
+  {
+    "title": "The Exorcist",
+    "release": 1973,
+    "score": 8.1
+  },
+  {
+    "title": "Platoon",
+    "release": 1986,
+    "score": 8
+  },
+  {
+    "title": "The Iron Giant",
+    "release": 1999,
+    "score": 8.1
+  },
+  {
+    "title": "Rush",
+    "release": 2013,
+    "score": 8.1
+  },
+  {
+    "title": "Stand by Me",
+    "release": 1986,
+    "score": 8.1
+  },
+  {
+    "title": "The Wizard of Oz",
+    "release": 1939,
+    "score": 8.1
+  },
+  {
+    "title": "The Battle of Algiers",
+    "release": 1966,
+    "score": 8.1
+  },
+  {
+    "title": "My Father and My Son",
+    "release": 2005,
+    "score": 8.2
+  },
+  {
+    "title": "The Passion of Joan of Arc",
+    "release": 1928,
+    "score": 8.1
+  },
+  {
+    "title": "The Handmaiden",
+    "release": 2016,
+    "score": 8.1
+  },
+  {
+    "title": "Drishyam",
+    "release": 2015,
+    "score": 8.2
+  }
+]
